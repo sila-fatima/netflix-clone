@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactus</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-seri;
+    }
+
+    nav {
+        background-color: black;
+        height: 10vh;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .first_item {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .netflixsvg {
+        fill: rgb(229, 9, 20);
+        width: 100px;
+    }
+
+    .btn2 {
+        width: 5vw;
+        margin-left: 20px;
+        font-weight: 600;
+        height: 4vh;
+        background-color: red;
+        border: none;
+        color: white;
+        border-radius: 5px;
+        font-size: medium;
+        cursor: pointer;
+
+    }
+
+    .btn2:hover {
+        background-color: #b30000;
+    }
+
+    .btn1 {
+        width: 6vw;
+        height: 4vh;
+        font-weight: 600;
+        border: 0.5px solid rgba(255, 255, 255, 0.4);
+        color: white;
+        border-radius: 5px;
+        font-size: medium;
+        cursor: pointer;
+        background-color: transparent;
+    }
+
+    .btn1:hover {
+        border: 1px solid white;
+    }
+
+    .first_item {
+        margin-left: 13vw;
+    }
+
+    .second_item {
+        margin-right: 13vw;
+    }
+
+    span a {
+        font-size: 23px;
+        font-weight: 400;
+        position: relative;
+        bottom: 4px;
+        text-decoration: none;
+        color: white;
+        margin-left: 15px;
+    }
+
+    span a:hover {
+        text-decoration: underline;
+        /* Optional: show underline on hover */
+    }
+
+    span {
+        margin-left: 15px;
+        font-size: 38px;
+        color: white;
+        font-weight: 100;
+    }
+
+    main {
+        width: 100%;
+        height: 80vh;
+        background-image: url('https://dnm.nflximg.net/api/v6/iMyKkw5SVrkCXbCfSBEb_Pjar5Y/AAAAQBTxE26zgLJoqZnmxUCfZtVJ2HbJUsVonZ_9Uo-pn68zarPK.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+
+    .first_part {
+        width: 100%;
+        height: 80vh;
+
+        background-color: white;
+    }
+
+    .body {
+        width: 45vw;
+        height: 60vh;
+
+
+        margin: auto;
+
+    }
+
+    .bodyh1 {
+        font-size: 45px;
+        margin-bottom: 30px;
+        margin-top: 30px;
+    }
+
+    .bodyh2 {
+        margin-bottom: 12px;
+        font-weight: bold;
+
+        font-size: larger;
+    }
+
+    input {
+        width: 43vw;
+        height: 5vh;
+        font-size: 18px;
+        padding-left: 15px;
+        position: relative;
+        margin-bottom: 40px;
+    }
+
+    .bodybtn3 {
+        height: 5.5vh;
+        width: 40px;
+        position: absolute;
+        right: 476px;
+        background-color: transparent;
+        border: none;
+
+    }
+
+    .submitsvg {
+        fill: rgb(102, 99, 99);
+    }
+
+    .bodyh2two {
+        padding-bottom: 10px;
+        font-size: larger;
+        font-weight: bold;
+        border-bottom: 2px solid rgba(219, 219, 219, 0.6);
+    }
+
+    ol {
+        list-style: none;
+    }
+
+    li a {
+        font-size: 18px;
+        padding-left: 8px;
+        color: black;
+        font-weight: bold;
+    }
+
+    li {
+        border-bottom: 2px solid rgba(219, 219, 219, 0.6);
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    li a:hover {
+        color: gray;
+    }
+
+    footer {
+        background: linear-gradient(10deg, rgba(229, 9, 20, 0) 58%, rgb(229, 9, 20) 128%), #000;
+        width: 100%;
+        height: 41vh;
+    }
+
+    .lastpart {
+        width: 60%;
+        margin: auto;
+        padding-top: 30px;
+    }
+
+    select {
+        background-color: transparent;
+        color: rgba(219, 219, 219, 0.6);
+        border: 1px solid rgba(219, 219, 219, 0.6);
+        width: 14vw;
+        height: 6vh;
+        font-size: large;
+        appearance: none;
+        -webkit-appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='25' width='30' viewBox='0 0 20 20'%3E%3Cpath d='M5 7l5 5 5-5z' fill='%23dbdbdb' opacity='0.6'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 12px center;
+        padding: 10px;
+        margin-bottom: 40px;
+    }
+
+    select:hover {
+        color: white;
+        background-color: rgba(219, 219, 219, 0.4);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='25' width='30' viewBox='0 0 20 20'%3E%3Cpath d='M5 7l5 5 5-5z' fill='white'/%3E%3C/svg%3E");
+        font-weight: 500;
+    }
+
+    option {
+        color: black;
+    }
+
+    .helplinks a {
+        display: block;
+        color: rgba(219, 219, 219, 0.6);
+        margin-bottom: 25px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .helplinks a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<body>
+    <header>
+        <nav>
+            <div class="first_item">
+
+                <svg class="netflixsvg" viewBox="0 0 111 30" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img"
+                    class="default-ltr-iqcdef-cache-17hp4kx e38gzvf2">
+                    <g>
+                        <path
+                            d="M105.06233,14.2806261 L110.999156,30 C109.249227,29.7497422 107.500234,29.4366857 105.718437,29.1554972 L102.374168,20.4686475 L98.9371075,28.4375293 C97.2499766,28.1563408 95.5928391,28.061674 93.9057081,27.8432843 L99.9372012,14.0931671 L94.4680851,-5.68434189e-14 L99.5313525,-5.68434189e-14 L102.593495,7.87421502 L105.874965,-5.68434189e-14 L110.999156,-5.68434189e-14 L105.06233,14.2806261 Z M90.4686475,-5.68434189e-14 L85.8749649,-5.68434189e-14 L85.8749649,27.2499766 C87.3746368,27.3437061 88.9371075,27.4055675 90.4686475,27.5930265 L90.4686475,-5.68434189e-14 Z M81.9055207,26.93692 C77.7186241,26.6557316 73.5307901,26.4064111 69.250164,26.3117443 L69.250164,-5.68434189e-14 L73.9366389,-5.68434189e-14 L73.9366389,21.8745899 C76.6248008,21.9373887 79.3120255,22.1557784 81.9055207,22.2804387 L81.9055207,26.93692 Z M64.2496954,10.6561065 L64.2496954,15.3435186 L57.8442216,15.3435186 L57.8442216,25.9996251 L53.2186709,25.9996251 L53.2186709,-5.68434189e-14 L66.3436123,-5.68434189e-14 L66.3436123,4.68741213 L57.8442216,4.68741213 L57.8442216,10.6561065 L64.2496954,10.6561065 Z M45.3435186,4.68741213 L45.3435186,26.2498828 C43.7810479,26.2498828 42.1876465,26.2498828 40.6561065,26.3117443 L40.6561065,4.68741213 L35.8121661,4.68741213 L35.8121661,-5.68434189e-14 L50.2183897,-5.68434189e-14 L50.2183897,4.68741213 L45.3435186,4.68741213 Z M30.749836,15.5928391 C28.687787,15.5928391 26.2498828,15.5928391 24.4999531,15.6875059 L24.4999531,22.6562939 C27.2499766,22.4678976 30,22.2495079 32.7809542,22.1557784 L32.7809542,26.6557316 L19.812541,27.6876933 L19.812541,-5.68434189e-14 L32.7809542,-5.68434189e-14 L32.7809542,4.68741213 L24.4999531,4.68741213 L24.4999531,10.9991564 C26.3126816,10.9991564 29.0936358,10.9054269 30.749836,10.9054269 L30.749836,15.5928391 Z M4.78114163,12.9684132 L4.78114163,29.3429562 C3.09401069,29.5313525 1.59340144,29.7497422 0,30 L0,-5.68434189e-14 L4.4690224,-5.68434189e-14 L10.562377,17.0315868 L10.562377,-5.68434189e-14 L15.2497891,-5.68434189e-14 L15.2497891,28.061674 C13.5935889,28.3437998 11.906458,28.4375293 10.1246602,28.6868498 L4.78114163,12.9684132 Z">
+                        </path>
+                    </g>
+                </svg>
+                <span>|<a href="">Help Center</a></span>
+            </div>
+            <div class="second_item">
+
+                <button class="btn1">Join Netflix</button>
+                <button class="btn2" onclick="window.location.href='signin.html'">Sign In</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="first_part">
+            <div class="body">
+                <h1 class="bodyh1">Contact us</h1>
+                <h2 class="bodyh2">Tell us more and we'll find the best solution for you</h2>
+                <input type="text" placeholder="Describe your issue">
+                <button class="bodybtn3"><svg class="submitsvg" xmlns="http://www.w3.org/2000/svg" width="20"
+                        height="12">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="m13.084 1.662 3.398 3.397H0v1.875h16.483l-3.4 3.4 1.327 1.326 4.999-5.001a.938.938 0 0 0 0-1.326l-5-4.997-1.325 1.326Z">
+                        </path>
+                    </svg></button>
+                <h2 class="bodyh2two">Quick Links</h2>
+                <ol class="quicklinks">
+                    <li><svg class="quicklinkssvgs" width="16" height="16" viewBox="0 0 24 24">
+                            <path d="M17 10V7A5 5 0 007 7v3H5v12h14V10zM9 7a3 3 0 016 0v3H9zm8 13H7v-8h10z"></path>
+                            <path d="M11 14h2v4h-2z"></path>
+                        </svg> <a href="">Reset password</a></li>
+                    <li><svg class="quicklinkssvgs " width="16" height="16" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M0.75 2C0.335786 2 0 2.33579 0 2.75V12.25C0 13.2165 0.783501 14 1.75 14H14.25C15.2165 14 16 13.2165 16 12.25V2.75C16 2.33579 15.6642 2 15.25 2H0.75ZM8 8.00978L2.76865 3.5H13.2313L8 8.00978ZM8.4897 9.56806L14.5 4.38677V12.25C14.5 12.3881 14.3881 12.5 14.25 12.5H1.75C1.61193 12.5 1.5 12.3881 1.5 12.25V4.38677L7.5103 9.56806L8 9.99022L8.4897 9.56806Z"
+                                fill="black"></path>
+                        </svg><a href="">Update email</a></li>
+                    <li>
+                        <svg class="quicklinkssvgs " width="16" height="16" viewBox="0 0 24 24">
+                            <path fill="none" d="M0 0h24v24H0z"></path>
+                            <path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm0 18a8 8 0 118-8 8 8 0 01-8 8z"></path>
+                            <path
+                                d="M11.89 14.72a1.47 1.47 0 101 .43 1.39 1.39 0 00-1-.43zM14.09 7a4.58 4.58 0 00-1.91-.38 4.6 4.6 0 00-2 .42 3.52 3.52 0 00-2 2.73h2.31A1.21 1.21 0 0111 9a1.81 1.81 0 011-.25 1.69 1.69 0 011 .28.82.82 0 01.38.67 1 1 0 01-.24.62 4.36 4.36 0 01-1 .73A3.27 3.27 0 0011 12.16a2.94 2.94 0 00-.31 1.43v.31h2.27v-.19a1.25 1.25 0 01.22-.68 2.83 2.83 0 01.92-.75 4.36 4.36 0 001.35-1.14 2.31 2.31 0 00.46-1.45 2.83 2.83 0 00-.47-1.62A3.19 3.19 0 0014.09 7z">
+                            </path>
+                        </svg><a href="">Get help signing in</a>
+                    </li>
+                    <li><svg class="quicklinkssvgs " width="16" height="16" viewBox="0 0 24 24">
+                            <path
+                                d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zM4 6h16v2H4zm0 12v-8h16v8z">
+                            </path>
+                            <path d="M15 14h3v2h-3z"></path>
+                        </svg><a href="">Update payment methode</a></li>
+                    <li><svg class="quicklinkssvgs " width="16" height="16" viewBox="0 0 24 24">
+                            <path
+                                d="M20 3.5v1.197L4 8.254V7.5H2v8h2v-.754l1 .223V18.5c0 .459.313.858.757.971l4 1a1 1 0 001.042-.371l2.471-3.293L20 18.301V19.5h2v-16h-2zM9.598 18.369L7 17.719v-2.307l4.127.918-1.529 2.039zM4 12.697v-2.394l16-3.557v9.508L4 12.697z">
+                            </path>
+                        </svg><a href="">Request TV shows or movies</a></li>
+                </ol>
+            </div>
+
+        </div>
+    </main>
+    <footer>
+        <div class="lastpart">
+         
+
+            <select name="" id="language_selector">
+                <option value="">Select a language</option>
+                <option value="ar">Arabic</option>
+                <option value="zh-cn">Chinese (Simplified)</option>
+                <option value="zh-tw">Chinese (Tradiotional)</option>
+                <option value="hr">Croatian</option>
+                <option value="cs">Czech</option>
+                <option value="da">Danish</option>
+                <option value="nl">Dutch</option>
+                <option value="en" selected="selected">English</option>
+                <option value="fill">Filipino</option>
+                <option value="fi">Finnish</option>
+                <option value="fr">French</option>
+                <option value="fr-ca">French (Canada)</option>
+                <option value="de">German</option>
+                <option value="el">Greek</option>
+                <option value="he">Hebrew</option>
+                <option value="hi">Hindi</option>
+                <option value="hu">Hungarian</option>
+                <option value="id">Indonesian</option>
+                <option value="it">Italian</option>
+                <option value="ja">Japanese</option>
+                <option value="ko">Korean</option>
+                <option value="ms">Malay</option>
+                <option value="nb">Norwegian</option>
+                <option value="pl">Polish</option>
+                <option value="pt">Portuguese (Brazil)</option>
+                <option value="pt-pt">Portuguese (Portugal)</option>
+                <option value="ro">Romanian</option>
+                <option value="ru">Russian</option>
+                <option value="es">Spanish (Latin America)</option>
+                <option value="es-es">Spanish (Spain)</option>
+                <option value="sv">Swedish</option>
+                <option value="th">Thai</option>
+                <option value="tr">Turkish</option>
+                <option value="uk">Ukrainian</option>
+                <option value="vi">Vietnamese</option>
+            </select>
+            <div class="helplinks">
+                <a href="">Term of Use</a>
+                <a href="">Privacy</a>
+                <a href="#" onclick="popup()">Cookie Preference</a>
+                <a href="">Corporate Information</a>
+            </div>
+        </div>
+    </footer>
+     <div id="cookie-popup-container" style="display:none; position:fixed; top:0; left:0; width:105%; height:100%; justify-content:center; align-items:center;">
+    <iframe src="cookie.html" style="width:105%; height:100%; border:none; border-radius:10px;"></iframe>
+    
+</div>
+<script>
+    let bodybtn3=document.getElementsByClassName('bodybtn3')[0];
+    bodybtn3.addEventListener('click',()=>{
+        bodybtn3.style.opacity='0'
+    })
+  let popupbox = document.getElementById('cookie-popup-container');
+
+
+function popup() {
+    popupbox.style.display = 'flex';
+    document.body.style.overflow = 'hidden'; // disable background scroll
+}
+
+// Listen for a message from the iframe
+window.addEventListener('message', (event) => {
+    // optionally check event.origin if cookie.html is on another domain
+    if (event.data === 'close-popup') {
+        popupbox.style.display = 'none';
+        document.body.style.overflow = ''; // enable scroll again
+    }
+});
+window.addEventListener('message', (event) => {
+    // optionally check event.origin if cookie.html is on another domain
+    if (event.data === 'save-popup') {
+        popupbox.style.display = 'none';
+        document.body.style.overflow = ''; // enable scroll again
+    }
+});
+</script>
+    
+
+
+
+
+
+</body>
+
+</html>
